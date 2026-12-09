@@ -81,14 +81,14 @@ export const RRG_SESSIONS = [
     dates: "May 19 to 23, 2027",
     days: "Wednesday to Sunday",
     price: "$1,750",
-    registerUrl: "",
+    registerUrl: "https://buy.stripe.com/fZu4gy5NQc6XgxbbFf5Rm00",
   },
   {
     id: "rrg-nov",
     dates: "November 10 to 14, 2027",
     days: "Wednesday to Sunday",
     price: "$1,750",
-    registerUrl: "",
+    registerUrl: "https://buy.stripe.com/6oU7sKekm8UL4Ot5gR5Rm01",
   },
 ];
 
