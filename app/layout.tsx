@@ -1,28 +1,25 @@
-import type { Metadata } from "next";
-import { Archivo, Bitter, IBM_Plex_Mono } from "next/font/google";
+import type { Metadata, Viewport } from "next";
+import { DM_Serif_Display, Manrope } from "next/font/google";
 import { SITE } from "@/lib/content";
 import "./globals.css";
 
-const bitter = Bitter({
+const manrope = Manrope({
   subsets: ["latin"],
-  variable: "--font-bitter",
-  weight: ["500", "600", "700", "800"],
+  variable: "--font-manrope",
+  weight: ["400", "500", "600", "700", "800"],
   display: "swap",
 });
 
-const archivo = Archivo({
+const dmSerif = DM_Serif_Display({
   subsets: ["latin"],
-  variable: "--font-archivo",
-  weight: ["400", "500", "600", "700"],
+  variable: "--font-dm-serif",
+  weight: "400",
   display: "swap",
 });
 
-const plex = IBM_Plex_Mono({
-  subsets: ["latin"],
-  variable: "--font-plex",
-  weight: ["400", "500"],
-  display: "swap",
-});
+export const viewport: Viewport = {
+  themeColor: "#F7F2E8",
+};
 
 export const metadata: Metadata = {
   title: SITE.title,
@@ -46,9 +43,9 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${bitter.variable} ${archivo.variable} ${plex.variable}`}
+      className={`${manrope.variable} ${dmSerif.variable}`}
     >
-      <body className="min-h-screen bg-chalk font-body text-body text-ink antialiased">
+      <body className="min-h-screen bg-paper font-body text-copy text-ink antialiased">
         {children}
       </body>
     </html>
