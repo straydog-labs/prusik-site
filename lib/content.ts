@@ -131,7 +131,7 @@ export const SERVICES: Service[] = [
       alt: "A climber in a blue shirt and helmet looking over her shoulder while reaching for a hold on an orange wall",
     },
     paragraphs: [
-      "Ongoing coaching to help you stay calm and commit when fear starts to take control. We start with your goals, then I build the plan and adjust it as you go.",
+      "Ongoing coaching to bring you the tools to stay committed and to be more intentional with your training. We start with your goals, then I build the plan and adjust it as you go.",
     ],
     points: [
       {
