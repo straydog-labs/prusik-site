@@ -4,72 +4,127 @@
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 76px;
+  background: theme("colors.paper");
 }
 
 body {
-  background: theme("colors.chalk");
+  background: theme("colors.paper");
   color: theme("colors.ink");
   font-family: theme("fontFamily.body");
-  font-size: 20px;
-  line-height: 1.7;
+  font-size: 1.125rem;
+  line-height: 1.65;
   -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
 }
 
-@keyframes hero-rise {
+::selection {
+  background: rgba(164, 70, 26, 0.22);
+}
+
+:focus-visible {
+  outline: 3px solid theme("colors.rust");
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+/* ---------- load-in (above the fold) ---------- */
+@keyframes rise {
   from {
     opacity: 0;
-    transform: translateY(16px);
+    transform: translateY(14px);
   }
   to {
     opacity: 1;
     transform: none;
   }
 }
+.rise {
+  animation: rise 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+.rise-1 {
+  animation-delay: 90ms;
+}
+.rise-2 {
+  animation-delay: 180ms;
+}
+.rise-3 {
+  animation-delay: 270ms;
+}
 
-.hero-rise {
-  animation: hero-rise 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
-}
-.hero-rise-delay-1 {
-  animation-delay: 80ms;
-}
-.hero-rise-delay-2 {
-  animation-delay: 160ms;
-}
-
+/* ---------- scroll reveal (below the fold; classes are added by JS) ---------- */
 .reveal-wait {
   opacity: 0;
-  transform: translateY(18px);
 }
-.reveal-in {
+.reveal-wait[data-dir="up"] {
+  transform: translateY(28px);
+}
+.reveal-wait[data-dir="left"] {
+  transform: translateX(-56px);
+}
+.reveal-wait[data-dir="right"] {
+  transform: translateX(56px);
+}
+.reveal-wait.reveal-in,
+.reveal-wait.reveal-in[data-dir] {
   opacity: 1;
   transform: none;
-  transition: opacity 0.55s cubic-bezier(0.22, 1, 0.36, 1),
-    transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+  transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* ---------- line art that draws itself ---------- */
+.draw {
+  stroke-dasharray: 1 1;
+  stroke-dashoffset: 0;
+}
+@keyframes draw-line {
+  from {
+    stroke-dashoffset: 1;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+.reveal-wait .draw {
+  stroke-dashoffset: 1;
+}
+.reveal-in .draw {
+  stroke-dashoffset: 0;
+  transition: stroke-dashoffset 1.6s cubic-bezier(0.45, 0, 0.2, 1) 0.25s;
+}
+
+/* services track: hides the native scrollbar on the pinned row */
+.no-scrollbar {
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+@supports not (overflow: clip) {
+  #services,
+  #about {
+    overflow-x: hidden;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto !important;
   }
-
-  .hero-rise,
-  .hero-rise-delay-1,
-  .hero-rise-delay-2 {
-    animation: none;
-  }
-
-  .reveal-wait,
-  .reveal-in {
-    opacity: 1;
-    transform: none;
-    transition: none;
-  }
-
   *,
   *::before,
   *::after {
     animation: none !important;
     transition: none !important;
     scroll-behavior: auto !important;
+  }
+  .reveal-wait {
+    opacity: 1;
+    transform: none;
+  }
+  .reveal-wait .draw {
+    stroke-dashoffset: 0;
   }
 }
