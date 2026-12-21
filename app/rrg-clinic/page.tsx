@@ -53,7 +53,8 @@ export default function RrgClinic() {
       </header>
 
       <main>
-        <section className="mx-auto max-w-page px-7 pb-8 pt-14 max-sm:px-5 max-sm:pt-10 md:pt-20">
+        <section className="mx-auto flex max-w-page items-start justify-between gap-8 px-7 pb-8 pt-14 max-sm:flex-col-reverse max-sm:gap-5 max-sm:px-5 max-sm:pt-10 md:pt-20">
+          <div>
           <p className="rise mb-5 font-mono text-eyebrow font-semibold uppercase text-rust">
             {CLINIC.place}
           </p>
@@ -61,6 +62,14 @@ export default function RrgClinic() {
             {CLINIC.title}
           </h1>
           <p className="rise rise-2 mt-5 text-[1.25rem] font-semibold text-ink">{CLINIC.dates}</p>
+          </div>
+          <img
+            src="/images/rww-logo-dark.png"
+            alt="The Warrior's Way logo"
+            width={640}
+            height={597}
+            className="rise rise-2 h-[96px] w-auto shrink-0 sm:h-[128px]"
+          />
         </section>
 
         <section className="mx-auto grid max-w-page items-start gap-10 px-7 pb-20 max-sm:px-5 lg:grid-cols-[1fr_380px] lg:gap-14">

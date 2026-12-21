@@ -112,6 +112,13 @@ export default function ClinicsPanel() {
         ) : null}
 
         <div className="min-w-0">
+          <img
+            src="/images/rww-logo-light.png"
+            alt="The Warrior's Way logo"
+            width={640}
+            height={597}
+            className="mb-5 h-[88px] w-auto sm:h-[104px]"
+          />
           <h2 className="text-balance font-display text-[clamp(2rem,3.6vw,2.9rem)] leading-[1.05] text-paper">
             {FALLING.title}
           </h2>
