@@ -225,7 +225,7 @@ export const ABOUT = {
   name: "John Campbell",
   role: "Founder & Coach",
   paragraphs: [
-    "Climbing has taught me how to work with my stress, my fears and my ego. There's a natural edge of comfort and stress that climbing brings up. Finding that edge, where I can learn when to push myself and when to let myself back off, has empowered me to fall in love with the process as I work towards my goals. I want to share that with as many people as I can.",
+    "Climbing has taught me how to work with my stress, my fears and my ego. There's a fascinating edge between comfort and stress that climbing brings up. Finding that edge, and learning when to push myself and when to let myself back off, has empowered me to fall in love with the process as I work towards my goals. I want to share that with as many people as I can.",
   ],
   photo: {
     src: "/images/john-campbell.jpg",
