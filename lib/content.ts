@@ -214,14 +214,18 @@ export const CLOSING = {
 /** Where the intake form sends people after they submit. */
 export const CAL_URL = "https://cal.com/john-campbell-fxgqfb/15min";
 
+/** The Warrior's Way network highlight (components/RwwBand.tsx). "25+ years" is the method's history, not John's. */
+export const RWW = {
+  logoAlt: "The Warrior's Way logo",
+  years: "25+ years of mental training",
+  line: "I train and coach as part of The Warrior's Way, a global training network for climbers and organizations.",
+};
+
 export const ABOUT = {
   name: "John Campbell",
-  role: "Founder, Guiding & Coaching",
+  role: "Founder & Coach",
   paragraphs: [
-    "Climbing has taught me how to work with my stress, my fears, my ego, at the crags and in every other part of my life.",
-    "Finding that edge, where I can know when to push myself and when to let myself back off, has empowered me to fall in love with the process as I work towards my goals. I want to share that with as many people as I can.",
-    "I started out as a performance coach for athletes, then climbing pulled me in and I started coaching climbers instead. What I found was the same thing I want for you: real empowerment under stress.",
-    "Now I bring it all together, exercise science, the mental game, and technique training, to help you find your edge and work with it, not against it.",
+    "Climbing has taught me how to work with my stress, my fears and my ego. There's a natural edge of comfort and stress that climbing brings up. Finding that edge, where I can learn when to push myself and when to let myself back off, has empowered me to fall in love with the process as I work towards my goals. I want to share that with as many people as I can.",
   ],
   photo: {
     src: "/images/john-campbell.jpg",
@@ -264,7 +268,6 @@ export const INTAKE = {
     { id: "private-clinic", label: "Private falling and commitment session (outdoors)" },
     { id: "host-clinic", label: "Host a clinic at my gym" },
     { id: "corporate", label: "Corporate & group program" },
-    { id: "rrg-may", label: "Red River Gorge clinic, May 19 to 23, 2027" },
     { id: "rrg-nov", label: "Red River Gorge clinic, November 10 to 14, 2027" },
   ],
 };

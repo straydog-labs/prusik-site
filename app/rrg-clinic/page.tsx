@@ -53,23 +53,23 @@ export default function RrgClinic() {
       </header>
 
       <main>
-        <section className="mx-auto flex max-w-page items-start justify-between gap-8 px-7 pb-8 pt-14 max-sm:flex-col-reverse max-sm:gap-5 max-sm:px-5 max-sm:pt-10 md:pt-20">
-          <div>
+        <section className="mx-auto max-w-page px-7 pb-8 pt-14 max-sm:px-5 max-sm:pt-10 md:pt-20">
           <p className="rise mb-5 font-mono text-eyebrow font-semibold uppercase text-rust">
             {CLINIC.place}
           </p>
-          <h1 className="rise rise-1 max-w-[18ch] font-display text-[clamp(2.4rem,6vw,4.6rem)] leading-[1.05] tracking-[-0.005em] text-ink">
-            {CLINIC.title}
-          </h1>
-          <p className="rise rise-2 mt-5 text-[1.25rem] font-semibold text-ink">{CLINIC.dates}</p>
+          <div className="flex items-center gap-4 sm:gap-7">
+            <img
+              src="/images/rww-logo-dark.png"
+              alt="The Warrior's Way logo"
+              width={640}
+              height={597}
+              className="rise rise-1 h-[72px] w-auto shrink-0 sm:h-[112px] lg:h-[132px]"
+            />
+            <h1 className="rise rise-1 max-w-[18ch] font-display text-[clamp(2.4rem,6vw,4.6rem)] leading-[1.05] tracking-[-0.005em] text-ink">
+              {CLINIC.title}
+            </h1>
           </div>
-          <img
-            src="/images/rww-logo-dark.png"
-            alt="The Warrior's Way logo"
-            width={640}
-            height={597}
-            className="rise rise-2 h-[96px] w-auto shrink-0 sm:h-[128px]"
-          />
+          <p className="rise rise-2 mt-5 text-[1.25rem] font-semibold text-ink">{CLINIC.dates}</p>
         </section>
 
         <section className="mx-auto grid max-w-page items-start gap-10 px-7 pb-20 max-sm:px-5 lg:grid-cols-[1fr_380px] lg:gap-14">

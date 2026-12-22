@@ -12,7 +12,7 @@ export const CLINIC = {
   } as { src: string; alt: string } | undefined,
   title: "Falling & Commitment Clinic",
   place: "Red River Gorge, Kentucky",
-  dates: "May 19 to 23 and November 10 to 14, 2027",
+  dates: "November 10 to 14, 2027",
   intro:
     "Five days on the part of climbing that strength and technique don’t fix: what happens in your head when the stakes are real. A small group, real practice, and honest conversation about the risk you’re taking.",
   topicsLabel: "What we’ll work on",
@@ -76,13 +76,6 @@ export const CLINIC = {
  * until it is set, the Register button opens the intake form for that session.
  */
 export const RRG_SESSIONS = [
-  {
-    id: "rrg-may",
-    dates: "May 19 to 23, 2027",
-    days: "Wednesday to Sunday",
-    price: "$1,750",
-    registerUrl: "https://buy.stripe.com/fZu4gy5NQc6XgxbbFf5Rm00",
-  },
   {
     id: "rrg-nov",
     dates: "November 10 to 14, 2027",

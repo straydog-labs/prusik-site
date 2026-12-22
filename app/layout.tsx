@@ -18,7 +18,7 @@ const dmSerif = DM_Serif_Display({
 });
 
 export const viewport: Viewport = {
-  themeColor: "#F7F2E8",
+  themeColor: "#EDE0C8",
 };
 
 export const metadata: Metadata = {

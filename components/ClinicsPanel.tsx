@@ -37,7 +37,7 @@ export default function ClinicsPanel() {
     },
     ...RRG_SESSIONS.map((r) => ({
       id: r.id,
-      label: `Red River Gorge · ${r.dates.startsWith("May") ? "May" : "Nov"}`,
+      label: "Red River Gorge · Nov",
       node: (
         <div>
           <p className="font-mono text-eyebrow font-semibold uppercase text-muted">{CLINIC.place}</p>
@@ -112,16 +112,18 @@ export default function ClinicsPanel() {
         ) : null}
 
         <div className="min-w-0">
-          <img
-            src="/images/rww-logo-light.png"
-            alt="The Warrior's Way logo"
-            width={640}
-            height={597}
-            className="mb-5 h-[88px] w-auto sm:h-[104px]"
-          />
-          <h2 className="text-balance font-display text-[clamp(2rem,3.6vw,2.9rem)] leading-[1.05] text-paper">
-            {FALLING.title}
-          </h2>
+          <div className="flex items-center gap-4 sm:gap-5">
+            <img
+              src="/images/rww-logo-light.png"
+              alt="The Warrior's Way logo"
+              width={640}
+              height={597}
+              className="h-[64px] w-auto shrink-0 sm:h-[84px]"
+            />
+            <h2 className="text-balance font-display text-[clamp(2rem,3.6vw,2.9rem)] leading-[1.05] text-paper">
+              {FALLING.title}
+            </h2>
+          </div>
           <p className="mt-4 max-w-[56ch] text-copy text-paper/85">{FALLING.lede}</p>
           <ul className="mt-5 grid max-w-[56ch] list-none gap-2 p-0">
             {FALLING.benefits.map((b) => (
